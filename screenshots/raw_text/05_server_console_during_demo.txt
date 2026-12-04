@@ -1,0 +1,14 @@
+> dotnet ChatServer\bin\Debug\net8.0\ChatServer.dll
+
+=== PDC Chat Server listening on port 9999 ===
+Waqar joined.
+Yusra joined.
+Maira joined.
+Waqar >> hello everyone
+Yusra >> hi Waqar
+Maira >> hey guys, PDC lab is fun
+[server] /list from Waqar
+[server] Rejected client: The name 'Waqar' is already online.
+Maira left.
+Yusra left.
+Waqar left.

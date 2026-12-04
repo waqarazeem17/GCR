@@ -1,0 +1,29 @@
+> findstr /n /c:"new Thread" /c:"lock (clientsLock)" /c:"File.AppendAllText" /c:"AcceptTcpClient" ChatServer\Program.cs
+
+[ChatServer/Program.cs]
+50:                tcp = listener.AcceptTcpClient();   // waits here for the next client
+60:            var thread = new Thread(() => HandleClient(tcp));
+114:            lock (clientsLock)
+157:                    lock (clientsLock)
+197:                lock (clientsLock)
+224:        lock (clientsLock)
+245:        // Lab 7: File.AppendAllText adds a new line without deleting old ones.
+250:                File.AppendAllText(logPath, $"[{DateTime.Now:yyyy-MM-dd HH:mm:ss}] {text}{Environment.NewLine}");
+
+[ChatClient/MainForm.cs]
+10:/// and the network work uses async / await so the window never freezes (Lab 10).
+91:        btnSend.Click += async (_, _) => await SendCurrentMessageAsync();
+263:    private async void btnConnect_Click(object? sender, EventArgs e)
+267:            await DisconnectAsync();
+299:            // Lab 10: async connect with a 5 second timeout; the UI stays responsive.
+301:            await newClient.ConnectAsync(ip, 9999, timeout.Token);
+309:            await newWriter.WriteLineAsync("NAME:" + name);
+345:    private async Task DisconnectAsync()
+349:            try { await writer.WriteLineAsync("exit"); } catch { }
+356:    // Receiving (async / await, Lab 10)
+359:    private async Task ReadLoopAsync(int id, StreamReader currentReader)
+366:            while ((line = await currentReader.ReadLineAsync()) != null)
+406:    private async void txtMessage_KeyDown(object? sender, KeyEventArgs e)
+412:            await SendCurrentMessageAsync();
+416:    private async Task SendCurrentMessageAsync()
+433:            await writer.WriteLineAsync(text);

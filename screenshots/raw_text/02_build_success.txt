@@ -1,0 +1,14 @@
+> dotnet build
+  Determining projects to restore...
+  Restored pndc_lab_proj\ChatServer\ChatServer.csproj (in 106 ms).
+  Restored pndc_lab_proj\ChatClient\ChatClient.csproj (in 106 ms).
+  Restored pndc_lab_proj\ChatTester\ChatTester.csproj (in 106 ms).
+  ChatClient -> pndc_lab_proj\ChatClient\bin\Debug\net8.0-windows\ChatClient.dll
+  ChatTester -> pndc_lab_proj\ChatTester\bin\Debug\net8.0\ChatTester.dll
+  ChatServer -> pndc_lab_proj\ChatServer\bin\Debug\net8.0\ChatServer.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.94

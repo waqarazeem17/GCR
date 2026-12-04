@@ -1,0 +1,4 @@
+> dotnet run --project ChatTester --no-build -- demo
+
+--- Step 4: a 4th client tries the duplicate name Waqar ---
+[4th client's window] ERROR: The name 'Waqar' is already online.

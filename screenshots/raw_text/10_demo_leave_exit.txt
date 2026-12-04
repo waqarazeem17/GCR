@@ -1,0 +1,8 @@
+> dotnet run --project ChatTester --no-build -- demo
+
+--- Step 6: Maira sends exit ---
+[Waqar's window] Maira left.
+[Yusra's window] Maira left.
+--- Step 7: Yusra closes her connection abruptly ---
+[Waqar's window] Yusra left.
+Demo finished.

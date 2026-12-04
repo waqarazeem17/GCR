@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio / Rider files
+.vs/
+.idea/
+*.user
+*.suo
+
+# Chat logs created while running the server
+chat_log.txt
+test_chat_log.txt
+test_*.txt
+
+# Test results
+TestResults/

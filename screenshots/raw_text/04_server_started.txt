@@ -1,0 +1,3 @@
+> dotnet ChatServer\bin\Debug\net8.0\ChatServer.dll
+
+=== PDC Chat Server listening on port 9999 ===

@@ -1,0 +1,19 @@
+> dotnet run --project ChatTester --no-build -- demo
+
+--- Step 1: Waqar, Yusra and Maira connect ---
+[Waqar's window] Waqar joined.
+[Waqar's window] Yusra joined.
+[Yusra's window] Yusra joined.
+[Waqar's window] Maira joined.
+[Yusra's window] Maira joined.
+[Maira's window] Maira joined.
+--- Step 2: Waqar, Yusra and Maira send messages ---
+[Waqar's window] Waqar >> hello everyone
+[Yusra's window] Waqar >> hello everyone
+[Maira's window] Waqar >> hello everyone
+[Waqar's window] Yusra >> hi Waqar
+[Yusra's window] Yusra >> hi Waqar
+[Maira's window] Yusra >> hi Waqar
+[Waqar's window] Maira >> hey guys, PDC lab is fun
+[Yusra's window] Maira >> hey guys, PDC lab is fun
+[Maira's window] Maira >> hey guys, PDC lab is fun

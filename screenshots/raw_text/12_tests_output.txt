@@ -1,0 +1,21 @@
+> dotnet run --project ChatTester --no-build
+Starting server: pndc_lab_proj\ChatServer\bin\Debug\net8.0\ChatServer.dll
+Server is ready on port 19999.
+
+[PASS] T1  Waqar connects and receives 'Waqar joined.'
+[PASS] T2  Yusra and Maira join; everyone sees the join lines
+[PASS] T3  A message is broadcast to all three clients
+[PASS] T4  Yusra's message reaches everyone
+[PASS] T5  /list replies only to the asker with all three names
+[PASS] T6  'Maira left.' is received exactly once by the others
+[PASS] T7  An abrupt disconnect still produces 'Yusra left.'
+[PASS] T8  A duplicate name is rejected and the real Waqar is not disturbed
+[PASS] T9  An empty name gets an ERROR: line
+[PASS] T10 A first line that is not NAME:... is rejected
+[PASS] T11 Three clients send 20 messages each; each receives all 60 lines intact
+[PASS] T12 25 simultaneous clients survive; observer gets all 25 messages; server still works
+[PASS] T13 An empty line is not broadcast
+[PASS] T14 test_chat_log.txt contains timestamped join/message/leave lines
+[PASS] T15 Connecting to a closed port fails quickly (server-down path works)
+
+RESULT: 15 passed, 0 failed

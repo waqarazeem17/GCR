@@ -1,0 +1,3 @@
+> dotnet ChatServer\bin\Debug\net8.0\ChatServer.dll   (a second server while the first is still running)
+
+Port 9999 is already in use. Close the other server first.

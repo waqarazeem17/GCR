@@ -1,0 +1,2 @@
+> dotnet --version
+8.0.428

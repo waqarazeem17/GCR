@@ -1,0 +1,8 @@
+> dotnet run --project ChatTester --no-build -- servertest
+
+--- T15: server-down check ---
+Trying to connect to 127.0.0.1:19998 (no server is running there)...
+Exception: System.Net.Sockets.SocketException (SocketError=ConnectionRefused, ErrorCode=10061): No connection could be made because the target machine actively refused it.
+[PASS] T15 Connecting to a closed port fails quickly (server-down path works)
+
+RESULT: 1 passed, 0 failed

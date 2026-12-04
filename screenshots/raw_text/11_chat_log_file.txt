@@ -1,0 +1,11 @@
+> type chat_log.txt
+
+[2026-12-04 18:35:01] Waqar joined.
+[2026-12-04 18:35:01] Yusra joined.
+[2026-12-04 18:35:03] Maira joined.
+[2026-12-04 18:35:05] Waqar >> hello everyone
+[2026-12-04 18:35:08] Yusra >> hi Waqar
+[2026-12-04 18:35:10] Maira >> hey guys, PDC lab is fun
+[2026-12-04 18:35:21] Maira left.
+[2026-12-04 18:35:22] Yusra left.
+[2026-12-04 18:35:24] Waqar left.

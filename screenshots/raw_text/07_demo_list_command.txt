@@ -1,0 +1,4 @@
+> dotnet run --project ChatTester --no-build -- demo
+
+--- Step 3: Waqar sends /list ---
+[Waqar's window] Online (3): Waqar, Yusra, Maira

@@ -1,0 +1,30 @@
+> tree (relative names, without bin, obj, screenshots, .git)
+
+pndc_lab_proj/
+|-- ChatClient/
+|   |-- ChatClient.csproj
+|   |-- MainForm.cs
+|   `-- Program.cs
+|-- ChatServer/
+|   |-- ChatServer.csproj
+|   `-- Program.cs
+|-- ChatTester/
+|   |-- ChatTester.csproj
+|   `-- Program.cs
+|-- tools/
+|   |-- redact_and_check.py
+|   `-- render_console.py
+|-- .gitignore
+|-- AGENT_PROMPT_PDC_Chat_Room.md
+|-- PdcChatRoom.sln
+|-- README.md
+|-- REPORT.md
+|-- REPORT_INFO.md
+|-- run_client.bat
+|-- run_client.sh
+|-- run_server.bat
+|-- run_server.sh
+|-- run_tests.bat
+|-- run_tests.sh
+|-- SCREENSHOT_GUIDE.md
+`-- VIVA_NOTES.md

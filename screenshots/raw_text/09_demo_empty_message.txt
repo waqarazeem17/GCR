@@ -1,0 +1,4 @@
+> dotnet run --project ChatTester --no-build -- demo
+
+--- Step 5: Waqar sends an empty line ---
+Empty message sent: nobody received anything
