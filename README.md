@@ -11,6 +11,10 @@ and an automatic **tester** with 15 socket tests plus a three-client demo.
 **Result:** clean build with **0 errors / 0 warnings**, and
 **`RESULT: 15 passed, 0 failed`**.
 
+> **New here?** Read **[HOW_TO_USE.md](HOW_TO_USE.md)** for the full step-by-step
+> guide with every command: build, server, clients, chat, tests, demo,
+> two-computer setup, troubleshooting and a teacher demonstration script.
+
 ---
 
 ## Features
@@ -89,6 +93,7 @@ GCR/
 |-- run_client.bat / .sh
 |-- run_tests.bat / .sh
 |-- README.md
+|-- HOW_TO_USE.md               full step-by-step usage guide
 `-- .gitignore
 ```
 
@@ -389,6 +394,7 @@ never write to the same client stream at the same time.
 
 ## Documentation
 
+- **Usage guide:** [`HOW_TO_USE.md`](HOW_TO_USE.md)
 - **Report:** [`reports/pndc-lab-proj-report.pdf`](reports/pndc-lab-proj-report.pdf)
   (Word version: [`reports/pndc-lab-proj-report.docx`](reports/pndc-lab-proj-report.docx))
 - **Screenshots:** [`screenshots/`](screenshots/)
